@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthyMe | We Care For You!</title>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #e8f5e9, #f1f8e9);
+      margin: 0;
+      padding: 0;
+      color: #1b5e20;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100vh;
+      justify-content: center;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      color: #2e7d32;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #388e3c;
+      margin-top: 10px;
+    }
+
+    .btn-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .option-btn {
+      background-color: #43a047;
+      color: white;
+      border: none;
+      padding: 15px 35px;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .option-btn:hover {
+      background-color: #2e7d32;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      text-align: center;
+      color: #4caf50;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .option-btn {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>💚 We Care For You!</h1>
+    <p>Welcome to <strong>HealthyMe</strong> — your personal health and wellness companion.</p>
+  </header>
+
+  <div class="btn-container">
+    <button class="option-btn" onclick="location.href='routine1.html'">🏃 Routine Info</button>
+    <button class="option-btn" onclick="location.href='daily_task1.html'">📅 Daily Task</button>
+    <button class="option-btn" onclick="location.href='montly_task1.html'">🗓️ Monthly Task</button>
+    <button class="option-btn" onclick="location.href='notification1.html'">🔔 Notifications</button>
+    <button class="option-btn" onclick="location.href='tracker1.html'">💧 Health Tracker</button>
+    <button class="option-btn" onclick="location.href='consulation1.html'">🩺Nearby Doctors</button>
+    <button class="option-btn" onclick="location.href='education1.html'">👤 Basic Info</button>
+     <button class="option-btn" onclick="location.href='history1.html'">📖 History</button>
+  </div>
+
+  <footer>
+    © 2025 HealthyMe | Designed for Wellness 🌿
+  </footer>
+</body>
+</html>
